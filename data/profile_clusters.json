@@ -1,0 +1,86 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "name": "Engaged High Achievers",
+      "level": "advanced",
+      "learning_style": "mixed",
+      "engagement_level": "high",
+      "typical_score_range": "75-90%",
+      "description": "This group consists of students who are highly engaged and achieving high scores, often demonstrating a strong understanding of the material.",
+      "size": 7966,
+      "avg_clicks": 20.507024867247477,
+      "avg_score": 78.32152597787106
+    },
+    {
+      "cluster_id": 1,
+      "name": "Moderately Engaged Performers",
+      "level": "intermediate",
+      "learning_style": "mixed",
+      "engagement_level": "medium",
+      "typical_score_range": "70-90%",
+      "description": "These students show moderate engagement with varying performance levels, often passing assessments with room for improvement.",
+      "size": 1521,
+      "avg_clicks": 58.44938117349837,
+      "avg_score": 82.75781574413773
+    },
+    {
+      "cluster_id": 2,
+      "name": "Underperforming Learners",
+      "level": "beginner",
+      "learning_style": "mixed",
+      "engagement_level": "low",
+      "typical_score_range": "60-80%",
+      "description": "This cluster includes learners who are struggling, showing low engagement and a mix of passing and failing results.",
+      "size": 3094,
+      "avg_clicks": 13.25083501392411,
+      "avg_score": 65.51698060440344
+    },
+    {
+      "cluster_id": 3,
+      "name": "Withdrawn Students",
+      "level": "beginner",
+      "learning_style": "mixed",
+      "engagement_level": "low",
+      "typical_score_range": "0-0%",
+      "description": "These students have withdrawn from their courses, displaying minimal engagement and no academic success.",
+      "size": 5995,
+      "avg_clicks": 3.19677387646268,
+      "avg_score": 1.6282930219627467
+    },
+    {
+      "cluster_id": 4,
+      "name": "Struggling Participants",
+      "level": "beginner",
+      "learning_style": "mixed",
+      "engagement_level": "low",
+      "typical_score_range": "20-80%",
+      "description": "This group is characterized by low engagement and a significant number of failing results, indicating a need for additional support.",
+      "size": 10243,
+      "avg_clicks": 14.354267532859192,
+      "avg_score": 71.55144186738447
+    },
+    {
+      "cluster_id": 5,
+      "name": "Inconsistent Performers",
+      "level": "beginner",
+      "learning_style": "mixed",
+      "engagement_level": "low",
+      "typical_score_range": "40-90%",
+      "description": "These learners show inconsistent engagement and performance, with a mix of passing and withdrawn statuses.",
+      "size": 3774,
+      "avg_clicks": 12.983183524236566,
+      "avg_score": 66.5920653610282
+    }
+  ],
+  "cluster_model_path": "/Volumes/mac/9raya/genAI/e-learning-project/data/kmeans_model.pkl",
+  "feature_scaler_path": "/Volumes/mac/9raya/genAI/e-learning-project/data/feature_scaler.pkl",
+  "features_used": [
+    "average_clicks",
+    "avg_score",
+    "num_assessments",
+    "studied_credits",
+    "num_of_prev_attempts"
+  ],
+  "created_at": "2026-01-30T18:49:49.776497"
+}

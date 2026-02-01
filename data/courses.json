@@ -1,0 +1,147 @@
+{
+  "courses": [
+    {
+      "course_id": "python_basics",
+      "title": "Python Basics",
+      "description": "Introduction to Python programming language. Learn variables, data types, control flow, and functions.",
+      "difficulty": "beginner",
+      "topics": ["python", "programming", "basics"],
+      "prerequisites": [],
+      "duration_hours": 10,
+      "content_type": "article",
+      "content": "Introduction to Python Programming. Python is a high-level, interpreted programming language known for its simplicity and readability. It supports multiple programming paradigms including procedural, object-oriented, and functional programming. Key concepts include variables (storing data), data types (integers, floats, strings, booleans), control structures (if/else, loops), functions (reusable code blocks), and modules (organizing code). Python uses indentation to define code blocks, making it visually clean. Start with print() for output, input() for user input, and basic arithmetic operations."
+    },
+    {
+      "course_id": "math_basics",
+      "title": "Math for Programming",
+      "description": "Essential mathematics for programmers. Covers algebra, logic, and basic discrete math.",
+      "difficulty": "beginner",
+      "topics": ["math", "algebra", "logic"],
+      "prerequisites": [],
+      "duration_hours": 8,
+      "content_type": "article",
+      "content": "Mathematics for Programmers. Essential math concepts include algebra (variables, equations, functions), logic (AND, OR, NOT operations, truth tables), and discrete mathematics. Boolean algebra forms the foundation of computer logic. Understanding number systems (binary, decimal, hexadecimal) is crucial. Set theory helps with data structures. Basic combinatorics (permutations, combinations) is useful for algorithm analysis. Linear algebra (vectors, matrices) becomes important for machine learning."
+    },
+    {
+      "course_id": "stats_basics",
+      "title": "Statistics Fundamentals",
+      "description": "Introduction to statistics and probability. Learn descriptive stats, distributions, and hypothesis testing.",
+      "difficulty": "beginner",
+      "topics": ["statistics", "probability", "math"],
+      "prerequisites": ["math_basics"],
+      "duration_hours": 12,
+      "content_type": "article",
+      "content": "Statistics for Data Science. Essential statistical concepts include measures of central tendency (mean, median, mode), measures of spread (standard deviation, variance, range), and percentiles. Probability distributions are fundamental: normal (bell curve), binomial (success/failure), Poisson (rare events). Hypothesis testing helps make data-driven decisions using p-values and confidence intervals. Correlation measures relationships between variables. Regression predicts outcomes based on inputs."
+    },
+    {
+      "course_id": "sql_basics",
+      "title": "SQL Fundamentals",
+      "description": "Learn SQL for data querying. Covers SELECT, JOIN, GROUP BY, and database design basics.",
+      "difficulty": "beginner",
+      "topics": ["sql", "databases", "data"],
+      "prerequisites": [],
+      "duration_hours": 8,
+      "content_type": "article",
+      "content": "SQL Database Fundamentals. SQL (Structured Query Language) manages relational databases. Core commands: SELECT retrieves data, INSERT adds records, UPDATE modifies data, DELETE removes records. WHERE filters results, ORDER BY sorts. JOIN operations (INNER, LEFT, RIGHT, FULL) combine tables. GROUP BY aggregates data with functions like COUNT, SUM, AVG, MAX, MIN. Subqueries nest queries. Indexes improve performance. Primary keys uniquely identify rows, foreign keys link tables."
+    },
+    {
+      "course_id": "python_data_structures",
+      "title": "Python Data Structures",
+      "description": "Advanced Python concepts. Lists, dictionaries, sets, classes, and algorithms.",
+      "difficulty": "intermediate",
+      "topics": ["python", "data_structures", "algorithms"],
+      "prerequisites": ["python_basics"],
+      "duration_hours": 15,
+      "content_type": "article",
+      "content": "Data Structures in Python. Lists are ordered, mutable sequences supporting indexing and slicing. Tuples are immutable sequences. Dictionaries store key-value pairs with O(1) lookup. Sets are unordered unique elements. List comprehensions create lists concisely. Classes define custom objects with attributes and methods. Inheritance shares behavior. Special methods (__init__, __str__) customize behavior. Algorithms: sorting (bubble, merge, quick), searching (linear, binary), recursion. Time complexity measures efficiency using Big O notation."
+    },
+    {
+      "course_id": "data_analysis",
+      "title": "Data Analysis with Python",
+      "description": "Data manipulation and analysis using pandas and numpy. Data cleaning, transformation, and exploration.",
+      "difficulty": "intermediate",
+      "topics": ["python", "pandas", "numpy", "data_analysis"],
+      "prerequisites": ["python_basics", "stats_basics"],
+      "duration_hours": 20,
+      "content_type": "article",
+      "content": "Data Analysis with Pandas and NumPy. NumPy provides efficient array operations for numerical computing. Pandas offers DataFrames for tabular data. Key operations: read_csv() loads data, head()/tail() preview data, describe() shows statistics. Data cleaning: dropna() removes nulls, fillna() imputes values, drop_duplicates() removes duplicates. Selection: loc[] by labels, iloc[] by position. GroupBy splits-applies-combines. Merge/join combines datasets. Pivot tables summarize data. Apply custom functions row/column-wise."
+    },
+    {
+      "course_id": "data_visualization",
+      "title": "Data Visualization",
+      "description": "Create compelling visualizations with matplotlib, seaborn, and plotly. Learn chart selection and best practices.",
+      "difficulty": "intermediate",
+      "topics": ["visualization", "matplotlib", "seaborn", "python"],
+      "prerequisites": ["data_analysis"],
+      "duration_hours": 12,
+      "content_type": "article",
+      "content": "Data Visualization with Python. Matplotlib is the foundation: plt.plot() for lines, plt.scatter() for points, plt.bar() for bars, plt.hist() for distributions. Customize with titles, labels, legends, colors. Seaborn adds statistical visualizations: heatmaps, violin plots, pair plots. Plotly creates interactive charts. Choose charts wisely: line for trends, bar for comparisons, scatter for relationships, pie for composition (use sparingly). Best practices: label axes, use appropriate scales, avoid chartjunk, ensure accessibility with colors."
+    },
+    {
+      "course_id": "ml_basics",
+      "title": "Machine Learning Fundamentals",
+      "description": "Introduction to ML concepts. Supervised learning, model evaluation, and scikit-learn.",
+      "difficulty": "intermediate",
+      "topics": ["machine_learning", "scikit-learn", "python"],
+      "prerequisites": ["data_analysis", "python_data_structures"],
+      "duration_hours": 25,
+      "content_type": "article",
+      "content": "Introduction to Machine Learning with scikit-learn. ML enables systems to learn from data. Supervised learning uses labeled data: classification (categories) and regression (continuous values). Common algorithms: Linear Regression, Logistic Regression, Decision Trees, Random Forests, SVM, KNN. Workflow: split data (train/test), fit model, predict, evaluate. Metrics: accuracy, precision, recall, F1 for classification; MSE, RMSE, R-squared for regression. Cross-validation prevents overfitting. Hyperparameter tuning with GridSearchCV optimizes models."
+    },
+    {
+      "course_id": "feature_engineering",
+      "title": "Feature Engineering",
+      "description": "Transform raw data into features for ML models. Encoding, scaling, and feature selection techniques.",
+      "difficulty": "intermediate",
+      "topics": ["machine_learning", "features", "preprocessing"],
+      "prerequisites": ["ml_basics"],
+      "duration_hours": 15,
+      "content_type": "article",
+      "content": "Feature Engineering for Machine Learning. Transform raw data into model-ready features. Encoding categorical variables: one-hot encoding, label encoding, target encoding. Scaling numerical features: StandardScaler (z-score), MinMaxScaler (0-1 range), RobustScaler (outlier-resistant). Handle missing data: imputation strategies. Feature creation: polynomial features, interaction terms, date extraction. Feature selection: filter methods (correlation), wrapper methods (RFE), embedded methods (Lasso). Dimensionality reduction: PCA, feature importance from tree models."
+    },
+    {
+      "course_id": "deep_learning",
+      "title": "Deep Learning",
+      "description": "Neural networks and deep learning with TensorFlow/Keras. CNNs, RNNs, and training techniques.",
+      "difficulty": "advanced",
+      "topics": ["deep_learning", "neural_networks", "tensorflow", "keras"],
+      "prerequisites": ["ml_basics"],
+      "duration_hours": 30,
+      "content_type": "article",
+      "content": "Deep Learning with Neural Networks. Neural networks consist of layers of neurons with weights and biases. Activation functions (ReLU, sigmoid, softmax) add non-linearity. Forward propagation computes predictions, backpropagation updates weights using gradient descent. TensorFlow/Keras simplify implementation. CNNs (Convolutional Neural Networks) excel at images using convolution and pooling layers. RNNs/LSTMs handle sequences. Training techniques: batch normalization, dropout regularization, learning rate scheduling. Transfer learning leverages pre-trained models. GPU acceleration speeds training."
+    },
+    {
+      "course_id": "nlp",
+      "title": "Natural Language Processing",
+      "description": "Text processing and NLP. Tokenization, embeddings, transformers, and language models.",
+      "difficulty": "advanced",
+      "topics": ["nlp", "text", "transformers", "deep_learning"],
+      "prerequisites": ["deep_learning"],
+      "duration_hours": 25,
+      "content_type": "article",
+      "content": "Natural Language Processing. NLP enables computers to understand human language. Text preprocessing: tokenization, lowercasing, removing stopwords, stemming/lemmatization. Text representation: bag-of-words, TF-IDF, word embeddings (Word2Vec, GloVe). Transformers revolutionized NLP with attention mechanisms. BERT provides bidirectional context understanding. GPT models generate text. Applications: sentiment analysis, named entity recognition, machine translation, question answering, text summarization. Libraries: NLTK, spaCy, Hugging Face Transformers."
+    },
+    {
+      "course_id": "computer_vision",
+      "title": "Computer Vision",
+      "description": "Image processing and computer vision. CNNs, object detection, and image classification.",
+      "difficulty": "advanced",
+      "topics": ["computer_vision", "images", "cnn", "deep_learning"],
+      "prerequisites": ["deep_learning"],
+      "duration_hours": 25,
+      "content_type": "article",
+      "content": "Computer Vision with Deep Learning. CV enables machines to interpret visual data. Image basics: pixels, channels (RGB), resolution. Preprocessing: resizing, normalization, augmentation (rotation, flipping). CNNs: convolutional layers detect features, pooling reduces dimensions, fully connected layers classify. Architectures: VGG, ResNet, Inception. Tasks: classification (what object), detection (where + what, YOLO, Faster R-CNN), segmentation (pixel-level classification). Transfer learning uses pretrained ImageNet models. OpenCV handles traditional image processing."
+    },
+    {
+      "course_id": "mlops",
+      "title": "MLOps & Deployment",
+      "description": "Deploy ML models to production. Docker, CI/CD, monitoring, and model serving.",
+      "difficulty": "advanced",
+      "topics": ["mlops", "deployment", "docker", "production"],
+      "prerequisites": ["ml_basics"],
+      "duration_hours": 20,
+      "content_type": "article",
+      "content": "MLOps: Operationalizing Machine Learning. MLOps bridges ML development and operations. Version control for code (Git), data (DVC), and models (MLflow). Containerization with Docker ensures reproducibility. CI/CD pipelines automate testing and deployment. Model serving: REST APIs (Flask, FastAPI), batch prediction, streaming. Monitoring: data drift, model performance degradation, latency. A/B testing compares models. Feature stores manage reusable features. Cloud platforms: AWS SageMaker, GCP Vertex AI, Azure ML. Kubernetes orchestrates containers at scale."
+    }
+  ]
+}

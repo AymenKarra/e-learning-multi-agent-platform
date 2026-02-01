@@ -1,0 +1,1570 @@
+{
+  "description": "Synthetic user-course ratings for collaborative filtering",
+  "ratings": [
+    {
+      "student_id": "S001",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S001",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S001",
+      "course": "sql_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S002",
+      "course": "python_basics",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S002",
+      "course": "math_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S002",
+      "course": "stats_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S002",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S003",
+      "course": "python_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S003",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S003",
+      "course": "math_basics",
+      "rating": 3.8
+    },
+    {
+      "student_id": "S003",
+      "course": "stats_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S003",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S003",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S004",
+      "course": "python_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S004",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S004",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S004",
+      "course": "data_analysis",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S004",
+      "course": "data_visualization",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S005",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S005",
+      "course": "python_data_structures",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S005",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S005",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S005",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S005",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S005",
+      "course": "feature_engineering",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S006",
+      "course": "python_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S006",
+      "course": "python_data_structures",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S006",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S006",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S006",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S006",
+      "course": "ml_basics",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S006",
+      "course": "deep_learning",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S007",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S007",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S007",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S007",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S007",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S007",
+      "course": "ml_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S007",
+      "course": "deep_learning",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S007",
+      "course": "nlp",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S008",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S008",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S008",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S008",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S008",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S008",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S008",
+      "course": "deep_learning",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S008",
+      "course": "computer_vision",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S009",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S009",
+      "course": "python_data_structures",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S009",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S009",
+      "course": "stats_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S009",
+      "course": "data_analysis",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S009",
+      "course": "ml_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S009",
+      "course": "mlops",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S010",
+      "course": "python_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S010",
+      "course": "sql_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S011",
+      "course": "python_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S011",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S011",
+      "course": "python_data_structures",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S012",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S012",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S012",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S012",
+      "course": "sql_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S012",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S013",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S013",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S013",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S013",
+      "course": "stats_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S013",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S013",
+      "course": "data_visualization",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S013",
+      "course": "ml_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S014",
+      "course": "python_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S014",
+      "course": "math_basics",
+      "rating": 3.9
+    },
+    {
+      "student_id": "S014",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S014",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S014",
+      "course": "data_visualization",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S015",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S015",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S015",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S015",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S015",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S015",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S015",
+      "course": "feature_engineering",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S015",
+      "course": "deep_learning",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S016",
+      "course": "python_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S016",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S016",
+      "course": "sql_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S016",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S017",
+      "course": "python_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S017",
+      "course": "python_data_structures",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S017",
+      "course": "math_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S017",
+      "course": "stats_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S017",
+      "course": "data_analysis",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S017",
+      "course": "ml_basics",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S017",
+      "course": "deep_learning",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S017",
+      "course": "nlp",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S017",
+      "course": "computer_vision",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S018",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S018",
+      "course": "python_data_structures",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S018",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S018",
+      "course": "stats_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S018",
+      "course": "data_analysis",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S018",
+      "course": "ml_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S018",
+      "course": "mlops",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S018",
+      "course": "feature_engineering",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S019",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S019",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S019",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S019",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S019",
+      "course": "ml_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S020",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S020",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S021",
+      "course": "python_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S021",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S021",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S021",
+      "course": "sql_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S021",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S021",
+      "course": "data_visualization",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S022",
+      "course": "python_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S022",
+      "course": "python_data_structures",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S022",
+      "course": "math_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S022",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S022",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S022",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S022",
+      "course": "deep_learning",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S022",
+      "course": "computer_vision",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S022",
+      "course": "mlops",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S023",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S023",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S023",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S023",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S023",
+      "course": "ml_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S023",
+      "course": "feature_engineering",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S024",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S024",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S024",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S024",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S024",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S024",
+      "course": "data_visualization",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S024",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S024",
+      "course": "deep_learning",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S024",
+      "course": "nlp",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S025",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S025",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S025",
+      "course": "sql_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S025",
+      "course": "python_data_structures",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S025",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S026",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S026",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S026",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S026",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S026",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S026",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S026",
+      "course": "feature_engineering",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S026",
+      "course": "mlops",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S027",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S027",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S027",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S027",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S027",
+      "course": "data_visualization",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S027",
+      "course": "ml_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S028",
+      "course": "python_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S028",
+      "course": "python_data_structures",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S028",
+      "course": "math_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S028",
+      "course": "stats_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S028",
+      "course": "data_analysis",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S028",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S028",
+      "course": "deep_learning",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S028",
+      "course": "nlp",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S028",
+      "course": "mlops",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S029",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S029",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S029",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S029",
+      "course": "sql_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S029",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S029",
+      "course": "python_data_structures",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S030",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S030",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S030",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S030",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S030",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S030",
+      "course": "data_visualization",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S030",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S030",
+      "course": "feature_engineering",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S031",
+      "course": "python_basics",
+      "rating": 3.8
+    },
+    {
+      "student_id": "S031",
+      "course": "math_basics",
+      "rating": 3.5
+    },
+    {
+      "student_id": "S032",
+      "course": "python_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S032",
+      "course": "python_data_structures",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S032",
+      "course": "math_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S032",
+      "course": "stats_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S032",
+      "course": "data_analysis",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S032",
+      "course": "ml_basics",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S032",
+      "course": "deep_learning",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S032",
+      "course": "nlp",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S032",
+      "course": "computer_vision",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S032",
+      "course": "mlops",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S032",
+      "course": "feature_engineering",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S033",
+      "course": "python_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S033",
+      "course": "sql_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S033",
+      "course": "math_basics",
+      "rating": 3.9
+    },
+    {
+      "student_id": "S034",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S034",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S034",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S034",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S034",
+      "course": "ml_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S034",
+      "course": "deep_learning",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S035",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S035",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S035",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S035",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S035",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S035",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S035",
+      "course": "deep_learning",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S035",
+      "course": "computer_vision",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S036",
+      "course": "python_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S036",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S036",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S036",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S036",
+      "course": "data_visualization",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S037",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S037",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S037",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S037",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S037",
+      "course": "sql_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S037",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S038",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S038",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S038",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S038",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S038",
+      "course": "ml_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S038",
+      "course": "feature_engineering",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S038",
+      "course": "mlops",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S039",
+      "course": "python_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S039",
+      "course": "python_data_structures",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S039",
+      "course": "math_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S039",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S039",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S039",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S039",
+      "course": "deep_learning",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S039",
+      "course": "nlp",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S040",
+      "course": "python_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S040",
+      "course": "math_basics",
+      "rating": 3.8
+    },
+    {
+      "student_id": "S040",
+      "course": "sql_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S041",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S041",
+      "course": "python_data_structures",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S041",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S041",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S041",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S041",
+      "course": "ml_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S042",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S042",
+      "course": "math_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S042",
+      "course": "stats_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S042",
+      "course": "data_analysis",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S042",
+      "course": "data_visualization",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S042",
+      "course": "ml_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S043",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S043",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S043",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S043",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S043",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S043",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S043",
+      "course": "deep_learning",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S043",
+      "course": "computer_vision",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S043",
+      "course": "mlops",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S044",
+      "course": "python_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S044",
+      "course": "math_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S044",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S044",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S044",
+      "course": "ml_basics",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S045",
+      "course": "python_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S045",
+      "course": "python_data_structures",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S045",
+      "course": "math_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S045",
+      "course": "stats_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S045",
+      "course": "data_analysis",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S045",
+      "course": "ml_basics",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S045",
+      "course": "feature_engineering",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S045",
+      "course": "deep_learning",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S045",
+      "course": "nlp",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S045",
+      "course": "mlops",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S046",
+      "course": "python_basics",
+      "rating": 4.1
+    },
+    {
+      "student_id": "S046",
+      "course": "sql_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S047",
+      "course": "python_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S047",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S047",
+      "course": "python_data_structures",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S047",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S047",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S047",
+      "course": "data_visualization",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S048",
+      "course": "python_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S048",
+      "course": "python_data_structures",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S048",
+      "course": "math_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S048",
+      "course": "stats_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S048",
+      "course": "data_analysis",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S048",
+      "course": "ml_basics",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S048",
+      "course": "deep_learning",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S048",
+      "course": "nlp",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S049",
+      "course": "python_basics",
+      "rating": 4.6
+    },
+    {
+      "student_id": "S049",
+      "course": "python_data_structures",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S049",
+      "course": "math_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S049",
+      "course": "stats_basics",
+      "rating": 4.5
+    },
+    {
+      "student_id": "S049",
+      "course": "data_analysis",
+      "rating": 4.7
+    },
+    {
+      "student_id": "S049",
+      "course": "ml_basics",
+      "rating": 4.9
+    },
+    {
+      "student_id": "S049",
+      "course": "deep_learning",
+      "rating": 4.8
+    },
+    {
+      "student_id": "S049",
+      "course": "computer_vision",
+      "rating": 5.0
+    },
+    {
+      "student_id": "S050",
+      "course": "python_basics",
+      "rating": 4.2
+    },
+    {
+      "student_id": "S050",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "S050",
+      "course": "stats_basics",
+      "rating": 4.3
+    },
+    {
+      "student_id": "S050",
+      "course": "sql_basics",
+      "rating": 4.4
+    },
+    {
+      "student_id": "S050",
+      "course": "data_analysis",
+      "rating": 4.5
+    },
+    {
+      "student_id": "demo_student",
+      "course": "python_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "demo_student",
+      "course": "math_basics",
+      "rating": 4.0
+    },
+    {
+      "student_id": "demo_student",
+      "course": "deep_learning",
+      "rating": 4.0
+    },
+    {
+      "student_id": "demo_student",
+      "course": "sql_basics",
+      "rating": 4.0
+    }
+  ]
+}
